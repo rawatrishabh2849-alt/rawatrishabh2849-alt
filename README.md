@@ -1,6 +1,6 @@
 # Hi, I'm Rishabh
 
-Aspiring AI & Data Engineer. B.Tech CSE (Data Science), Dev Bhoomi Uttarakhand University, graduating 2028.
+Aspiring AI & Data Engineer. B.Tech CSE (Data Science), Dev Bhoomi Uttarakhand University, graduating 2029.
 
 **Skills:** Python, SQL, pandas, C, C++, Java, Git, GitHub Actions
 
